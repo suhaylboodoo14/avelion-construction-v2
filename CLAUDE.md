@@ -511,7 +511,7 @@ website_url  — hidden, aria-hidden, tabIndex=-1, off-screen
 
 ### Core:
 ```
-Framework:    Next.js 14 App Router (TypeScript strict mode)
+Framework:    Next.js 16 App Router (TypeScript strict mode)
 Styling:      Tailwind CSS with custom config (tokens defined in §3)
 Components:   shadcn/ui (base components only — all styling overridden to Avelion brand)
 CMS:          Sanity v2 (Sanity-native from Day 1 — no static content arrays in JSX)
